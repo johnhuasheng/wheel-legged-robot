@@ -1,0 +1,8 @@
+# Keil 编译输出与个人界面配置
+MDK-ARM/CtrlBoard-H7_IMU/
+MDK-ARM/*.uvguix.*
+MDK-ARM/JLinkLog.txt
+MDK-ARM/*.lst
+MDK-ARM/build_log.txt
+# 厂商库（未改动，体积大）
+Drivers/
